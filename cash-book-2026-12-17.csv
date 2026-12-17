@@ -1,0 +1,5 @@
+"Date","Type","Member","Description","Cash In (UGX)","Cash Out (UGX)","Running Balance (UGX)"
+"2026-12-17","savings_deposit","NSUBUGA NOAH","Savings deposit","10000","0","10000"
+"2026-12-17","savings_deposit","NSUBUGA NOAH","Savings deposit","50000","0","60000"
+"2026-12-17","loan_disbursement","NSUBUGA NOAH","Loan disbursed to NSUBUGA NOAH (10% reducing)","0","1000000","-940000"
+"2026-12-17","loan_repayment","NSUBUGA NOAH","Loan repayment from NSUBUGA NOAH","200000","0","-740000"
